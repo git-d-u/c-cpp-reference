@@ -1,6 +1,6 @@
 # C++ 8. 例外処理
 
-[← 前: モダンC++](07-modern-cpp.md) | [目次](../README.md) | [付録: C と C++ の違い →](../appendix/c-vs-cpp.md)
+[← 前: モダンC++](07-modern-cpp.md) | [目次](../index.md) | [付録: C と C++ の違い →](../appendix/c-vs-cpp.md)
 
 ---
 
@@ -147,4 +147,4 @@ else   std::cerr << r.error();
 
 ---
 
-[← 前: モダンC++](07-modern-cpp.md) | [目次](../README.md) | [付録: C と C++ の違い →](../appendix/c-vs-cpp.md)
+[← 前: モダンC++](07-modern-cpp.md) | [目次](../index.md) | [付録: C と C++ の違い →](../appendix/c-vs-cpp.md)

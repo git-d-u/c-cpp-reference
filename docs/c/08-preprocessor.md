@@ -1,6 +1,6 @@
 # C言語 8. プリプロセッサ
 
-[← 前: 標準ライブラリ](07-stdlib.md) | [目次](../README.md) | [C++ 1. 基本 →](../cpp/01-basics.md)
+[← 前: 標準ライブラリ](07-stdlib.md) | [目次](../index.md) | [C++ 1. 基本 →](../cpp/01-basics.md)
 
 ---
 
@@ -166,4 +166,4 @@ void c_function(int x);
 
 ---
 
-[← 前: 標準ライブラリ](07-stdlib.md) | [目次](../README.md) | [C++ 1. 基本 →](../cpp/01-basics.md)
+[← 前: 標準ライブラリ](07-stdlib.md) | [目次](../index.md) | [C++ 1. 基本 →](../cpp/01-basics.md)

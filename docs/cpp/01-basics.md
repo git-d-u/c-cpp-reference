@@ -1,6 +1,6 @@
 # C++ 1. C++の基本（Cとの違い）
 
-[← C言語: プリプロセッサ](../c/08-preprocessor.md) | [目次](../README.md) | [次: クラスとオブジェクト指向 →](02-classes.md)
+[← C言語: プリプロセッサ](../c/08-preprocessor.md) | [目次](../index.md) | [次: クラスとオブジェクト指向 →](02-classes.md)
 
 ---
 
@@ -213,4 +213,4 @@ for (const auto &x : v) { }       // const 参照（読み取り専用。大き�
 
 ---
 
-[← C言語: プリプロセッサ](../c/08-preprocessor.md) | [目次](../README.md) | [次: クラスとオブジェクト指向 →](02-classes.md)
+[← C言語: プリプロセッサ](../c/08-preprocessor.md) | [目次](../index.md) | [次: クラスとオブジェクト指向 →](02-classes.md)

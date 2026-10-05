@@ -1,6 +1,6 @@
 # C++ 5. STL アルゴリズムとイテレータ
 
-[← 前: STL コンテナ](04-stl-containers.md) | [目次](../README.md) | [次: メモリ管理とスマートポインタ →](06-memory.md)
+[← 前: STL コンテナ](04-stl-containers.md) | [目次](../index.md) | [次: メモリ管理とスマートポインタ →](06-memory.md)
 
 ---
 
@@ -163,4 +163,4 @@ std::greater<int>{}(3, 1);    // => true
 
 ---
 
-[← 前: STL コンテナ](04-stl-containers.md) | [目次](../README.md) | [次: メモリ管理とスマートポインタ →](06-memory.md)
+[← 前: STL コンテナ](04-stl-containers.md) | [目次](../index.md) | [次: メモリ管理とスマートポインタ →](06-memory.md)

@@ -1,6 +1,6 @@
 # C言語 4. 配列・ポインタ・文字列
 
-[← 前: 関数](03-functions.md) | [目次](../README.md) | [次: 構造体・共用体・列挙型 →](05-structs.md)
+[← 前: 関数](03-functions.md) | [目次](../index.md) | [次: 構造体・共用体・列挙型 →](05-structs.md)
 
 ---
 
@@ -147,4 +147,4 @@ int *bad(void)
 
 ---
 
-[← 前: 関数](03-functions.md) | [目次](../README.md) | [次: 構造体・共用体・列挙型 →](05-structs.md)
+[← 前: 関数](03-functions.md) | [目次](../index.md) | [次: 構造体・共用体・列挙型 →](05-structs.md)

@@ -1,6 +1,6 @@
 # C言語 7. 標準ライブラリ
 
-[← 前: 動的メモリ管理](06-memory.md) | [目次](../README.md) | [次: プリプロセッサ →](08-preprocessor.md)
+[← 前: 動的メモリ管理](06-memory.md) | [目次](../index.md) | [次: プリプロセッサ →](08-preprocessor.md)
 
 ---
 
@@ -132,7 +132,7 @@ fclose(fp);
 | `strstr(s, sub)` | 部分文字列の位置 |
 | `strtok(s, delim)` | トークン分割（元の文字列を書き換える） |
 | `strspn` / `strcspn` | 指定文字集合に含まれる / 含まれない先頭部分の長さ |
-| `memcpy` / `memmove` / `memset` / `memcmp` | メモリ操作（[動的メモリ管理](06-memory.md#66-メモリ操作関数stringh) 参照） |
+| `memcpy` / `memmove` / `memset` / `memcmp` | メモリ操作（[動的メモリ管理](06-memory.md#66-メモリ操作関数) 参照） |
 
 ```c
 char buf[32];
@@ -261,4 +261,4 @@ if (!fp) {
 
 ---
 
-[← 前: 動的メモリ管理](06-memory.md) | [目次](../README.md) | [次: プリプロセッサ →](08-preprocessor.md)
+[← 前: 動的メモリ管理](06-memory.md) | [目次](../index.md) | [次: プリプロセッサ →](08-preprocessor.md)

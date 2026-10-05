@@ -1,6 +1,6 @@
 # C言語 5. 構造体・共用体・列挙型
 
-[← 前: 配列・ポインタ・文字列](04-pointers-arrays.md) | [目次](../README.md) | [次: 動的メモリ管理 →](06-memory.md)
+[← 前: 配列・ポインタ・文字列](04-pointers-arrays.md) | [目次](../index.md) | [次: 動的メモリ管理 →](06-memory.md)
 
 ---
 
@@ -125,4 +125,4 @@ typedef enum { OFF, ON } Switch;
 
 ---
 
-[← 前: 配列・ポインタ・文字列](04-pointers-arrays.md) | [目次](../README.md) | [次: 動的メモリ管理 →](06-memory.md)
+[← 前: 配列・ポインタ・文字列](04-pointers-arrays.md) | [目次](../index.md) | [次: 動的メモリ管理 →](06-memory.md)

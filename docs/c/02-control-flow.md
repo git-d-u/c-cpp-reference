@@ -1,6 +1,6 @@
 # C言語 2. 制御構文
 
-[← 前: 基本文法とデータ型](01-basics.md) | [目次](../README.md) | [次: 関数 →](03-functions.md)
+[← 前: 基本文法とデータ型](01-basics.md) | [目次](../index.md) | [次: 関数 →](03-functions.md)
 
 ---
 
@@ -113,4 +113,4 @@ err_open:
 
 ---
 
-[← 前: 基本文法とデータ型](01-basics.md) | [目次](../README.md) | [次: 関数 →](03-functions.md)
+[← 前: 基本文法とデータ型](01-basics.md) | [目次](../index.md) | [次: 関数 →](03-functions.md)

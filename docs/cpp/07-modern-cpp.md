@@ -1,6 +1,6 @@
 # C++ 7. モダンC++
 
-[← 前: メモリ管理とスマートポインタ](06-memory.md) | [目次](../README.md) | [次: 例外処理 →](08-exceptions.md)
+[← 前: メモリ管理とスマートポインタ](06-memory.md) | [目次](../index.md) | [次: 例外処理 →](08-exceptions.md)
 
 ---
 
@@ -308,4 +308,4 @@ int dice = dist(gen);
 
 ---
 
-[← 前: メモリ管理とスマートポインタ](06-memory.md) | [目次](../README.md) | [次: 例外処理 →](08-exceptions.md)
+[← 前: メモリ管理とスマートポインタ](06-memory.md) | [目次](../index.md) | [次: 例外処理 →](08-exceptions.md)

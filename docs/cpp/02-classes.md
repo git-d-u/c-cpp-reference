@@ -1,6 +1,6 @@
 # C++ 2. クラスとオブジェクト指向
 
-[← 前: C++の基本](01-basics.md) | [目次](../README.md) | [次: テンプレート →](03-templates.md)
+[← 前: C++の基本](01-basics.md) | [目次](../index.md) | [次: テンプレート →](03-templates.md)
 
 ---
 
@@ -244,4 +244,4 @@ void inspect(const Box &b) { std::cout << b.secret_; }
 
 ---
 
-[← 前: C++の基本](01-basics.md) | [目次](../README.md) | [次: テンプレート →](03-templates.md)
+[← 前: C++の基本](01-basics.md) | [目次](../index.md) | [次: テンプレート →](03-templates.md)

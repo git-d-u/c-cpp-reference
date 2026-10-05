@@ -1,0 +1,84 @@
+site_name: C / C++ 基本リファレンス
+site_description: C言語とC++の基本的な文法・標準ライブラリのリファレンス
+site_url: https://u-git-git.github.io/c-cpp-reference/
+repo_url: https://github.com/U-git-git/c-cpp-reference
+repo_name: U-git-git/c-cpp-reference
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: ja
+  palette:
+    # OS の設定に合わせてライト/ダークを切り替え
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替え
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替え
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs          # 上部に C / C++ / 付録 のタブ
+    - navigation.sections
+    - navigation.footer        # ページ下部に前後ページへのリンク
+    - navigation.top           # 「トップへ戻る」ボタン
+    - navigation.instant
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy        # コードブロックのコピーボタン
+
+plugins:
+  - search:
+      lang: ja
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+      # 日本語の見出しでもアンカーが GitHub と同じ形式になるようにする
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+nav:
+  - ホーム: index.md
+  - C言語:
+      - 1. 基本文法とデータ型: c/01-basics.md
+      - 2. 制御構文: c/02-control-flow.md
+      - 3. 関数: c/03-functions.md
+      - 4. 配列・ポインタ・文字列: c/04-pointers-arrays.md
+      - 5. 構造体・共用体・列挙型: c/05-structs.md
+      - 6. 動的メモリ管理: c/06-memory.md
+      - 7. 標準ライブラリ: c/07-stdlib.md
+      - 8. プリプロセッサ: c/08-preprocessor.md
+  - C++:
+      - 1. C++の基本: cpp/01-basics.md
+      - 2. クラスとオブジェクト指向: cpp/02-classes.md
+      - 3. テンプレート: cpp/03-templates.md
+      - 4. STL コンテナ: cpp/04-stl-containers.md
+      - 5. STL アルゴリズム: cpp/05-stl-algorithms.md
+      - 6. メモリ管理とスマートポインタ: cpp/06-memory.md
+      - 7. モダンC++: cpp/07-modern-cpp.md
+      - 8. 例外処理: cpp/08-exceptions.md
+  - 付録:
+      - C と C++ の違い: appendix/c-vs-cpp.md
+      - ビルドの基本: appendix/build.md

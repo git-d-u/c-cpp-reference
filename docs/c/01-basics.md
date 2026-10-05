@@ -1,6 +1,6 @@
 # C言語 1. 基本文法とデータ型
 
-[← 目次へ戻る](../README.md) | [次: 制御構文 →](02-control-flow.md)
+[← 目次へ戻る](../index.md) | [次: 制御構文 →](02-control-flow.md)
 
 ---
 
@@ -208,4 +208,4 @@ if (a < b) { /* ... */ }  // a が unsigned に変換され、大きな値とな
 
 ---
 
-[← 目次へ戻る](../README.md) | [次: 制御構文 →](02-control-flow.md)
+[← 目次へ戻る](../index.md) | [次: 制御構文 →](02-control-flow.md)

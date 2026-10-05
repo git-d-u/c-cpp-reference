@@ -1,6 +1,6 @@
 # C++ 3. テンプレート
 
-[← 前: クラスとオブジェクト指向](02-classes.md) | [目次](../README.md) | [次: STL コンテナ →](04-stl-containers.md)
+[← 前: クラスとオブジェクト指向](02-classes.md) | [目次](../index.md) | [次: STL コンテナ →](04-stl-containers.md)
 
 ---
 
@@ -176,4 +176,4 @@ twice(3);      // OK
 
 ---
 
-[← 前: クラスとオブジェクト指向](02-classes.md) | [目次](../README.md) | [次: STL コンテナ →](04-stl-containers.md)
+[← 前: クラスとオブジェクト指向](02-classes.md) | [目次](../index.md) | [次: STL コンテナ →](04-stl-containers.md)

@@ -1,6 +1,6 @@
 # C++ 6. メモリ管理とスマートポインタ
 
-[← 前: STL アルゴリズムとイテレータ](05-stl-algorithms.md) | [目次](../README.md) | [次: モダンC++ →](07-modern-cpp.md)
+[← 前: STL アルゴリズムとイテレータ](05-stl-algorithms.md) | [目次](../index.md) | [次: モダンC++ →](07-modern-cpp.md)
 
 ---
 
@@ -134,4 +134,4 @@ std::vector<int> make_big() {
 
 ---
 
-[← 前: STL アルゴリズムとイテレータ](05-stl-algorithms.md) | [目次](../README.md) | [次: モダンC++ →](07-modern-cpp.md)
+[← 前: STL アルゴリズムとイテレータ](05-stl-algorithms.md) | [目次](../index.md) | [次: モダンC++ →](07-modern-cpp.md)

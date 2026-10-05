@@ -1,6 +1,6 @@
 # C++ 4. STL コンテナ
 
-[← 前: テンプレート](03-templates.md) | [目次](../README.md) | [次: STL アルゴリズムとイテレータ →](05-stl-algorithms.md)
+[← 前: テンプレート](03-templates.md) | [目次](../index.md) | [次: STL アルゴリズムとイテレータ →](05-stl-algorithms.md)
 
 ---
 
@@ -200,4 +200,4 @@ auto [a, b, c] = t;            // C++17 構造化束縛
 
 ---
 
-[← 前: テンプレート](03-templates.md) | [目次](../README.md) | [次: STL アルゴリズムとイテレータ →](05-stl-algorithms.md)
+[← 前: テンプレート](03-templates.md) | [目次](../index.md) | [次: STL アルゴリズムとイテレータ →](05-stl-algorithms.md)

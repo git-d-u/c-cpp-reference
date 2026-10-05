@@ -1,6 +1,6 @@
 # C言語 3. 関数
 
-[← 前: 制御構文](02-control-flow.md) | [目次](../README.md) | [次: 配列・ポインタ・文字列 →](04-pointers-arrays.md)
+[← 前: 制御構文](02-control-flow.md) | [目次](../index.md) | [次: 配列・ポインタ・文字列 →](04-pointers-arrays.md)
 
 ---
 
@@ -147,4 +147,4 @@ BinOp ops[] = { add, mul };
 
 ---
 
-[← 前: 制御構文](02-control-flow.md) | [目次](../README.md) | [次: 配列・ポインタ・文字列 →](04-pointers-arrays.md)
+[← 前: 制御構文](02-control-flow.md) | [目次](../index.md) | [次: 配列・ポインタ・文字列 →](04-pointers-arrays.md)

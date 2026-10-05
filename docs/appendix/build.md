@@ -1,6 +1,6 @@
 # 付録 B. コンパイルとビルドの基本
 
-[← 前: C と C++ の違い](c-vs-cpp.md) | [目次](../README.md)
+[← 前: C と C++ の違い](c-vs-cpp.md) | [目次](../index.md)
 
 ---
 
@@ -126,4 +126,4 @@ clean:
 
 ---
 
-[← 前: C と C++ の違い](c-vs-cpp.md) | [目次](../README.md)
+[← 前: C と C++ の違い](c-vs-cpp.md) | [目次](../index.md)

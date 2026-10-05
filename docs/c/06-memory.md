@@ -1,6 +1,6 @@
 # C言語 6. 動的メモリ管理
 
-[← 前: 構造体・共用体・列挙型](05-structs.md) | [目次](../README.md) | [次: 標準ライブラリ →](07-stdlib.md)
+[← 前: 構造体・共用体・列挙型](05-structs.md) | [目次](../index.md) | [次: 標準ライブラリ →](07-stdlib.md)
 
 ---
 
@@ -80,7 +80,9 @@ for (size_t r = 0; r < rows; r++) free(m2[r]);
 free(m2);
 ```
 
-## 6.6 メモリ操作関数（`<string.h>`）
+## 6.6 メモリ操作関数
+
+ヘッダ: `<string.h>`
 
 ```c
 memset(buf, 0, sizeof buf);       // バイト単位で値を埋める
@@ -106,4 +108,4 @@ int r = memcmp(a, b, n);          // n バイト比較（0 なら等しい）
 
 ---
 
-[← 前: 構造体・共用体・列挙型](05-structs.md) | [目次](../README.md) | [次: 標準ライブラリ →](07-stdlib.md)
+[← 前: 構造体・共用体・列挙型](05-structs.md) | [目次](../index.md) | [次: 標準ライブラリ →](07-stdlib.md)

@@ -1,6 +1,6 @@
 # C / C++ 基本リファレンス
 
-C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・Linux の基本をまとめたリファレンスです。
+C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・Linux・Windows の基本をまとめたリファレンスです。
 スマホでも読みやすいよう、検索・ダークモード・コードのコピーに対応しています。
 
 > 対象規格: C は **C11/C17** を基準、C++ は **C++17** を基準とし、C++20 以降の機能には注記を付けています。
@@ -179,6 +179,30 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
 </div>
 
+## Windows（7 〜 11）
+
+<div class="grid cards" markdown>
+
+-   **[1. 標準的なディレクトリ構成](windows/01-directories.md)**
+
+    ---
+
+    System32 と SysWOW64、ユーザーフォルダと AppData、環境変数
+
+-   **[2. セキュリティ上重要な場所](windows/02-security.md)**
+
+    ---
+
+    自動起動の場所（スタートアップ・Run キー・タスク・サービス）、アカウント、NTFS 権限
+
+-   **[3. ログの場所と見方](windows/03-logs.md)**
+
+    ---
+
+    イベントログ、重要なイベント ID とログオンの種類、Get-WinEvent、監査ポリシー
+
+</div>
+
 ## 付録
 
 <div class="grid cards" markdown>
@@ -208,6 +232,7 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 - [Intel SDM](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) — x86-64 命令の公式仕様
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/current/) / [MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/)
 - [Filesystem Hierarchy Standard 3.0](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html)
+- [Windows のセキュリティ監査イベント (Microsoft Learn)](https://learn.microsoft.com/ja-jp/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor)
 
 ## 表記について
 

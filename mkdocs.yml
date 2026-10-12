@@ -1,5 +1,5 @@
 site_name: C / C++ 基本リファレンス
-site_description: C言語・C++・アセンブラ・SQL・Linux の基本リファレンス
+site_description: C言語・C++・アセンブラ・SQL・Linux・Windows の基本リファレンス
 site_url: https://git-d-u.github.io/c-cpp-reference/
 repo_url: https://github.com/git-d-u/c-cpp-reference
 repo_name: git-d-u/c-cpp-reference
@@ -28,7 +28,7 @@ theme:
   icon:
     repo: fontawesome/brands/github
   features:
-    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / Linux / 付録 のタブ
+    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / Linux / Windows / 付録 のタブ
     - navigation.sections
     - navigation.footer        # ページ下部に前後ページへのリンク
     - navigation.top           # 「トップへ戻る」ボタン
@@ -91,6 +91,10 @@ nav:
       - 1. 標準的なディレクトリ構成: linux/01-directories.md
       - 2. セキュリティ上重要な場所: linux/02-security.md
       - 3. ログの場所と見方: linux/03-logs.md
+  - Windows:
+      - 1. 標準的なディレクトリ構成: windows/01-directories.md
+      - 2. セキュリティ上重要な場所: windows/02-security.md
+      - 3. ログの場所と見方: windows/03-logs.md
   - 付録:
       - C と C++ の違い: appendix/c-vs-cpp.md
       - ビルドの基本: appendix/build.md

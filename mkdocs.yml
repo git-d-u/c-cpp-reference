@@ -1,8 +1,8 @@
 site_name: C / C++ 基本リファレンス
 site_description: C言語とC++の基本的な文法・標準ライブラリのリファレンス
-site_url: https://u-git-git.github.io/c-cpp-reference/
-repo_url: https://github.com/U-git-git/c-cpp-reference
-repo_name: U-git-git/c-cpp-reference
+site_url: https://git-d-u.github.io/c-cpp-reference/
+repo_url: https://github.com/git-d-u/c-cpp-reference
+repo_name: git-d-u/c-cpp-reference
 edit_uri: edit/main/docs/
 
 theme:

@@ -4,7 +4,7 @@ C言語とC++の基本的な文法・標準ライブラリをまとめたリフ�
 
 ## 📖 Webサイトで読む（おすすめ）
 
-**https://u-git-git.github.io/c-cpp-reference/**
+**https://git-d-u.github.io/c-cpp-reference/**
 
 検索、ダークモード、コードのコピーボタンに対応しており、スマホでも読みやすい表示になっています。
 

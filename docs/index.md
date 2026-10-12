@@ -1,6 +1,6 @@
 # C / C++ 基本リファレンス
 
-C言語とC++の基本的な文法・標準ライブラリをまとめたリファレンスです。
+C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・Linux の基本をまとめたリファレンスです。
 スマホでも読みやすいよう、検索・ダークモード・コードのコピーに対応しています。
 
 > 対象規格: C は **C11/C17** を基準、C++ は **C++17** を基準とし、C++20 以降の機能には注記を付けています。
@@ -113,6 +113,72 @@ C言語とC++の基本的な文法・標準ライブラリをまとめたリフ�
 
 </div>
 
+## アセンブラ（x86-64）
+
+<div class="grid cards" markdown>
+
+-   **[1. 基本とレジスタ・構文](asm/01-basics.md)**
+
+    ---
+
+    レジスタ、フラグ、Intel 構文と AT&T 構文、アドレッシング、スタック
+
+-   **[2. 命令と読み方](asm/02-reading.md)**
+
+    ---
+
+    よく出る命令、条件分岐とループ、呼び出し規約、逆アセンブルの手順
+
+-   **[3. つまずきポイントと解き方](asm/03-pitfalls.md)**
+
+    ---
+
+    構文の向き、lea、符号、引数レジスタ、スタックのアライメント、最適化
+
+</div>
+
+## SQL
+
+<div class="grid cards" markdown>
+
+-   **[1. 基本構文](sql/01-syntax.md)**
+
+    ---
+
+    DDL / DML、SELECT の実行順、JOIN、サブクエリ、ウィンドウ関数、トランザクション
+
+-   **[2. 権限と GRANT OPTION](sql/02-grant.md)**
+
+    ---
+
+    GRANT / REVOKE、WITH GRANT OPTION、CASCADE、ロール（PostgreSQL / MySQL）
+
+</div>
+
+## Linux
+
+<div class="grid cards" markdown>
+
+-   **[1. 標準的なディレクトリ構成](linux/01-directories.md)**
+
+    ---
+
+    FHS、/etc /usr /var の中身、よく使う確認コマンド
+
+-   **[2. セキュリティ上重要な場所](linux/02-security.md)**
+
+    ---
+
+    passwd / shadow、sudoers、SSH、パーミッションと SUID、不審なプロセスの調べ方
+
+-   **[3. ログの場所と見方](linux/03-logs.md)**
+
+    ---
+
+    journald と rsyslog、ディストリ別のログの場所、認証ログの読み方、last / lastb
+
+</div>
+
 ## 付録
 
 <div class="grid cards" markdown>
@@ -138,6 +204,10 @@ C言語とC++の基本的な文法・標準ライブラリをまとめたリフ�
 - [ISO C++ 委員会 (WG21)](https://isocpp.org/std/the-standard) — C++ 規格
 - [ISO C 委員会 (WG14)](https://www.open-std.org/jtc1/sc22/wg14/) — C 規格
 - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) — モダンC++のガイドライン
+
+- [Intel SDM](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) — x86-64 命令の公式仕様
+- [PostgreSQL Documentation](https://www.postgresql.org/docs/current/) / [MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/)
+- [Filesystem Hierarchy Standard 3.0](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html)
 
 ## 表記について
 

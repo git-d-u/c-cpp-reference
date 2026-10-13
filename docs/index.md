@@ -1,6 +1,6 @@
 # C / C++ 基本リファレンス
 
-C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・Linux・Windows の基本をまとめたリファレンスです。
+C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・PHP・Linux・Windows の基本をまとめたリファレンスです。
 スマホでも読みやすいよう、検索・ダークモード・コードのコピーに対応しています。
 
 > 対象規格: C は **C11/C17** を基準、C++ は **C++17** を基準とし、C++20 以降の機能には注記を付けています。
@@ -155,6 +155,24 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
 </div>
 
+## PHP
+
+<div class="grid cards" markdown>
+
+-   **[1. 構文と使い方](php/01-syntax.md)**
+
+    ---
+
+    変数・配列・比較・match・関数・クラス・例外、フォームの受け取り、PDO、8.x の新機能
+
+-   **[2. セキュリティ対策とやってはいけない例](php/02-security.md)**
+
+    ---
+
+    SQL インジェクション、XSS、CSRF、セッション、パスワード保存、コマンド・ファイル操作、危険な関数
+
+</div>
+
 ## Linux
 
 <div class="grid cards" markdown>
@@ -230,6 +248,7 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) — モダンC++のガイドライン
 
 - [Intel SDM](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) — x86-64 命令の公式仕様
+- [PHP マニュアル](https://www.php.net/manual/ja/)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/current/) / [MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/)
 - [Filesystem Hierarchy Standard 3.0](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html)
 - [Windows のセキュリティ監査イベント (Microsoft Learn)](https://learn.microsoft.com/ja-jp/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor)

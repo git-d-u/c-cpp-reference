@@ -201,6 +201,12 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
     Windows PowerShell 1.0〜5.1 と PowerShell 7 の違い、変数・比較演算子・パイプライン・関数、7 で追加された演算子
 
+-   **[2. セキュアなコーディングとダメな例](powershell/02-secure-coding.md)**
+
+    ---
+
+    Invoke-Expression、資格情報の扱い、実行ポリシー、証明書の検証、入力の検証、ログへの漏えい、PSScriptAnalyzer
+
 </div>
 
 ## Linux

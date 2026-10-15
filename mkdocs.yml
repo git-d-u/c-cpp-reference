@@ -95,6 +95,7 @@ nav:
       - 2. 便利な関数と、使わない場合の書き方: python/02-builtins.md
   - PowerShell:
       - 1. 版ごとの違いと基本構文: powershell/01-versions.md
+      - 2. セキュアなコーディングとダメな例: powershell/02-secure-coding.md
   - Linux:
       - 1. 標準的なディレクトリ構成: linux/01-directories.md
       - 2. セキュリティ上重要な場所: linux/02-security.md

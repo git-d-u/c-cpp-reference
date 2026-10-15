@@ -1,6 +1,6 @@
 # PowerShell 1. 版ごとの違いと基本構文
 
-[目次](../index.md)
+[目次](../index.md) | [次: セキュアなコーディングとダメな例 →](02-secure-coding.md)
 
 ---
 

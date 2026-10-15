@@ -96,6 +96,7 @@ nav:
   - PowerShell:
       - 1. 版ごとの違いと基本構文: powershell/01-versions.md
       - 2. セキュアなコーディングとダメな例: powershell/02-secure-coding.md
+      - 3. SSH・ファイル転送・リモート操作: powershell/03-remote.md
   - Linux:
       - 1. 標準的なディレクトリ構成: linux/01-directories.md
       - 2. セキュリティ上重要な場所: linux/02-security.md

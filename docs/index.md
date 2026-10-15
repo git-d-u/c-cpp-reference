@@ -207,6 +207,12 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
     Invoke-Expression、資格情報の扱い、実行ポリシー、証明書の検証、入力の検証、ログへの漏えい、PSScriptAnalyzer
 
+-   **[3. SSH・ファイル転送・リモート操作](powershell/03-remote.md)**
+
+    ---
+
+    OpenSSH（鍵認証・設定ファイル・踏み台・トンネル）、scp / sftp、WinRM と SSH のリモート、FTP / FTPS、つながらないときの確認
+
 </div>
 
 ## Linux

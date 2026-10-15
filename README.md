@@ -1,6 +1,6 @@
 # C / C++ 基本リファレンス
 
-C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・PHP・Linux・Windows の基本をまとめたリファレンスです。
+C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・PHP・PowerShell・Linux・Windows の基本をまとめたリファレンスです。
 
 ## 📖 Webサイトで読む（おすすめ）
 
@@ -17,6 +17,7 @@ Markdown ファイルは [docs/](docs/) にあります。目次は [docs/index.
 - アセンブラ: [docs/asm/](docs/asm/)
 - SQL: [docs/sql/](docs/sql/)
 - PHP: [docs/php/](docs/php/)
+- PowerShell: [docs/powershell/](docs/powershell/)
 - Linux: [docs/linux/](docs/linux/)
 - Windows: [docs/windows/](docs/windows/)
 - 付録: [docs/appendix/](docs/appendix/)

@@ -267,6 +267,12 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
     GCC / MSVC / CMake / Make
 
+-   **[型変換の早見表](appendix/type-conversion.md)**
+
+    ---
+
+    C / C++ / Python / PHP / SQL / PowerShell / bash / アセンブラの型変換を比較
+
 </div>
 
 ## 参考資料（一次情報）

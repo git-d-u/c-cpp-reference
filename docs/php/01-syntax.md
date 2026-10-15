@@ -352,6 +352,7 @@ $slug = ' PHP 8.5 Released '
 
 ## 参考資料
 
+- [型変換の早見表](../appendix/type-conversion.md) — この言語を含む各言語の型変換の例
 - [PHP マニュアル（日本語）](https://www.php.net/manual/ja/)
 - [サポートされているバージョン](https://www.php.net/supported-versions.php)
 - [PHP 8.4 リリース情報](https://www.php.net/releases/8.4/ja.php) / [PHP 8.5 リリース情報](https://www.php.net/releases/8.5/ja.php)

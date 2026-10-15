@@ -231,6 +231,7 @@ cur.execute("SELECT * FROM users WHERE name = %s", (name,))
 
 ## 参考資料
 
+- [型変換の早見表](../appendix/type-conversion.md) — この言語を含む各言語の型変換の例
 - [PostgreSQL 文書（日本語）](https://www.postgresql.jp/document/)
 - [PostgreSQL Documentation: SQL Commands](https://www.postgresql.org/docs/current/sql-commands.html)
 - [MySQL 8.4 Reference Manual: SQL Statements](https://dev.mysql.com/doc/refman/8.4/en/sql-statements.html)

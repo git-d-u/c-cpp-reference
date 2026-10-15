@@ -106,3 +106,4 @@ nav:
   - 付録:
       - C と C++ の違い: appendix/c-vs-cpp.md
       - ビルドの基本: appendix/build.md
+      - 型変換の早見表: appendix/type-conversion.md

@@ -1,5 +1,5 @@
 site_name: C / C++ 基本リファレンス
-site_description: C言語・C++・アセンブラ・SQL・PHP・PowerShell・Linux・Windows の基本リファレンス
+site_description: C言語・C++・アセンブラ・SQL・PHP・Python・PowerShell・Linux・Windows の基本リファレンス
 site_url: https://git-d-u.github.io/c-cpp-reference/
 repo_url: https://github.com/git-d-u/c-cpp-reference
 repo_name: git-d-u/c-cpp-reference
@@ -28,7 +28,7 @@ theme:
   icon:
     repo: fontawesome/brands/github
   features:
-    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / PHP / PowerShell / Linux / Windows / 付録 のタブ
+    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / PHP / Python / PowerShell / Linux / Windows / 付録 のタブ
     - navigation.sections
     - navigation.footer        # ページ下部に前後ページへのリンク
     - navigation.top           # 「トップへ戻る」ボタン
@@ -90,6 +90,8 @@ nav:
   - PHP:
       - 1. 構文と使い方: php/01-syntax.md
       - 2. セキュリティ対策とやってはいけない例: php/02-security.md
+  - Python:
+      - 1. 基本構文と型の変換: python/01-basics.md
   - PowerShell:
       - 1. 版ごとの違いと基本構文: powershell/01-versions.md
   - Linux:

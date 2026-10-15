@@ -98,6 +98,7 @@ nav:
       - 1. 標準的なディレクトリ構成: linux/01-directories.md
       - 2. セキュリティ上重要な場所: linux/02-security.md
       - 3. ログの場所と見方: linux/03-logs.md
+      - 4. シェルスクリプトとワンライナー: linux/04-shell-script.md
   - Windows:
       - 1. 標準的なディレクトリ構成: windows/01-directories.md
       - 2. セキュリティ上重要な場所: windows/02-security.md

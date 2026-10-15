@@ -92,6 +92,7 @@ nav:
       - 2. セキュリティ対策とやってはいけない例: php/02-security.md
   - Python:
       - 1. 基本構文と型の変換: python/01-basics.md
+      - 2. 便利な関数と、使わない場合の書き方: python/02-builtins.md
   - PowerShell:
       - 1. 版ごとの違いと基本構文: powershell/01-versions.md
   - Linux:

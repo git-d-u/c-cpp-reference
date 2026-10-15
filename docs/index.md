@@ -183,6 +183,12 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
     型、文字列、リスト・辞書、制御構文、関数、クラス、例外、ファイル、int・str・chr・ord・bytes などの型変換
 
+-   **[2. 便利な関数と、使わない場合の書き方](python/02-builtins.md)**
+
+    ---
+
+    len・sum・max・sorted・enumerate・zip・map・any・join・Counter などと、同じ処理をループで書いた例
+
 </div>
 
 ## PowerShell

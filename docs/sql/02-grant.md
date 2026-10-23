@@ -1,6 +1,6 @@
 # SQL 2. 権限と GRANT OPTION
 
-[← 前: 基本構文](01-syntax.md) | [目次](../index.md)
+[← 前: 基本構文](01-syntax.md) | [目次](../index.md) | [次: DB・テーブル・カラムの確認方法 →](03-metadata.md)
 
 ---
 

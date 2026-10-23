@@ -153,6 +153,12 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
     GRANT / REVOKE、WITH GRANT OPTION、CASCADE、ロール（PostgreSQL / MySQL）
 
+-   **[3. DB・テーブル・カラムの確認と information_schema](sql/03-metadata.md)**
+
+    ---
+
+    DB・テーブル・列の一覧の出し方、制約の確認、information_schema の構造と役割、セキュリティとの関係
+
 </div>
 
 ## PHP

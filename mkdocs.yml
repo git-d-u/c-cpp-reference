@@ -87,6 +87,7 @@ nav:
   - SQL:
       - 1. 基本構文: sql/01-syntax.md
       - 2. 権限と GRANT OPTION: sql/02-grant.md
+      - 3. DB・テーブル・カラムの確認と information_schema: sql/03-metadata.md
   - PHP:
       - 1. 構文と使い方: php/01-syntax.md
       - 2. セキュリティ対策とやってはいけない例: php/02-security.md

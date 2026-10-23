@@ -1,6 +1,6 @@
 # C / C++ 基本リファレンス
 
-C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・PHP・Python・PowerShell・Linux・Windows の基本をまとめたリファレンスです。
+C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・PHP・JavaScript・Python・PowerShell・Linux・Windows の基本をまとめたリファレンスです。
 スマホでも読みやすいよう、検索・ダークモード・コードのコピーに対応しています。
 
 > 対象規格: C は **C11/C17** を基準、C++ は **C++17** を基準とし、C++20 以降の機能には注記を付けています。
@@ -179,6 +179,36 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
 </div>
 
+## JavaScript
+
+<div class="grid cards" markdown>
+
+-   **[1. 動作条件と処理の流れ](javascript/01-runtime.md)**
+
+    ---
+
+    ブラウザと Node.js、script の defer / async / module、ページ表示の流れ、イベントループ
+
+-   **[2. 構文](javascript/02-syntax.md)**
+
+    ---
+
+    const / let、型と変換、比較、制御構文、配列・オブジェクト、クラス、例外、モジュール
+
+-   **[3. 関数の解説と使い方](javascript/03-functions.md)**
+
+    ---
+
+    関数の書き方、引数、クロージャ、コールバック、配列の便利な関数、Promise と async / await
+
+-   **[4. HTML・PHP との組み合わせ](javascript/04-html-php.md)**
+
+    ---
+
+    DOM 操作、イベントとフォーム、PHP からの値の渡し方、fetch で PHP と通信、セキュリティ
+
+</div>
+
 ## Python
 
 <div class="grid cards" markdown>
@@ -309,6 +339,7 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
 - [Intel SDM](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) — x86-64 命令の公式仕様
 - [PHP マニュアル](https://www.php.net/manual/ja/)
+- [MDN Web Docs（JavaScript）](https://developer.mozilla.org/ja/docs/Web/JavaScript)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/current/) / [MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/)
 - [Filesystem Hierarchy Standard 3.0](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html)
 - [Windows のセキュリティ監査イベント (Microsoft Learn)](https://learn.microsoft.com/ja-jp/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor)

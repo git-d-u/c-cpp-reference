@@ -1,6 +1,6 @@
 # JavaScript 4. HTML・PHP との組み合わせ
 
-[← 前: 関数](03-functions.md) | [目次](../index.md)
+[← 前: 関数](03-functions.md) | [目次](../index.md) | [次: DOM の構造と書き換えパターン →](05-dom-patterns.md)
 
 ---
 

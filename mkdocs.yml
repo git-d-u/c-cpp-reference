@@ -96,6 +96,7 @@ nav:
       - 2. 構文: javascript/02-syntax.md
       - 3. 関数の解説と使い方: javascript/03-functions.md
       - 4. HTML・PHP との組み合わせ: javascript/04-html-php.md
+      - 5. DOM の構造と書き換えパターン: javascript/05-dom-patterns.md
   - Python:
       - 1. 基本構文と型の変換: python/01-basics.md
       - 2. 便利な関数と、使わない場合の書き方: python/02-builtins.md

@@ -1,5 +1,5 @@
 site_name: C / C++ 基本リファレンス
-site_description: C言語・C++・アセンブラ・SQL・PHP・JavaScript・Python・PowerShell・Linux・Windows の基本リファレンス
+site_description: C言語・C++・アセンブラ・SQL・HTML・PHP・JavaScript・Python・PowerShell・Linux・Windows の基本リファレンス
 site_url: https://git-d-u.github.io/c-cpp-reference/
 repo_url: https://github.com/git-d-u/c-cpp-reference
 repo_name: git-d-u/c-cpp-reference
@@ -28,7 +28,7 @@ theme:
   icon:
     repo: fontawesome/brands/github
   features:
-    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / PHP / JavaScript / Python / PowerShell / Linux / Windows / 付録 のタブ
+    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / HTML / PHP / JavaScript / Python / PowerShell / Linux / Windows / 付録 のタブ
     - navigation.sections
     - navigation.footer        # ページ下部に前後ページへのリンク
     - navigation.top           # 「トップへ戻る」ボタン
@@ -60,6 +60,12 @@ markdown_extensions:
         kwds:
           case: lower
 
+# HTML の例で、コードの横に表示結果を出すための CSS と JavaScript
+extra_css:
+  - stylesheets/html-demo.css
+extra_javascript:
+  - javascripts/html-demo.js
+
 nav:
   - ホーム: index.md
   - C言語:
@@ -88,6 +94,9 @@ nav:
       - 1. 基本構文: sql/01-syntax.md
       - 2. 権限と GRANT OPTION: sql/02-grant.md
       - 3. DB・テーブル・カラムの確認と information_schema: sql/03-metadata.md
+  - HTML:
+      - 1. 基本の構文: html/01-basics.md
+      - 2. フォームとページの骨組み: html/02-forms-layout.md
   - PHP:
       - 1. 構文と使い方: php/01-syntax.md
       - 2. セキュリティ対策とやってはいけない例: php/02-security.md

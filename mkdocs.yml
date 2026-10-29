@@ -118,6 +118,7 @@ nav:
       - 2. セキュリティ上重要な場所: linux/02-security.md
       - 3. ログの場所と見方: linux/03-logs.md
       - 4. シェルスクリプトとワンライナー: linux/04-shell-script.md
+      - 5. 標準入力・標準出力・標準エラー出力とリダイレクト: linux/05-stdio-redirect.md
   - Windows:
       - 1. 標準的なディレクトリ構成: windows/01-directories.md
       - 2. セキュリティ上重要な場所: windows/02-security.md

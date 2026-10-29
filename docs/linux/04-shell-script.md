@@ -1,6 +1,6 @@
 # Linux 4. シェルスクリプトとワンライナー
 
-[← 前: ログの場所と見方](03-logs.md) | [目次](../index.md)
+[← 前: ログの場所と見方](03-logs.md) | [目次](../index.md) | [次: 標準入力・標準出力・標準エラー出力とリダイレクト →](05-stdio-redirect.md)
 
 ---
 
@@ -199,6 +199,8 @@ for k in "${!ages[@]}"; do echo "$k: ${ages[$k]}"; done
 
 ## 4.8 入出力とリダイレクト
 
+> 標準入力・標準出力・標準エラー出力の仕組みと、リダイレクトの詳しい説明は [5章](05-stdio-redirect.md) にまとめています。
+
 | 書き方 | 意味 |
 |-------|------|
 | `cmd > file` | 標準出力をファイルに書く（上書き） |
@@ -208,8 +210,8 @@ for k in "${!ages[@]}"; do echo "$k: ${ages[$k]}"; done
 | `cmd &> file` | 上と同じ（bash） |
 | `cmd > /dev/null 2>&1` | 出力をすべて捨てる |
 | `cmd < file` | ファイルを標準入力にする |
-| `cmd1 \| cmd2` | cmd1 の出力を cmd2 の入力にする（パイプ） |
-| `cmd \| tee file` | 画面に表示しながらファイルにも書く |
+| `cmd1 | cmd2` | cmd1 の出力を cmd2 の入力にする（パイプ） |
+| `cmd | tee file` | 画面に表示しながらファイルにも書く |
 
 !!! warning "`2>&1` の位置"
     `cmd 2>&1 > file` と書くと、エラー出力は画面に出たままになります。リダイレクトは左から順に処理されるため、`> file` を先に書きます。
@@ -232,7 +234,7 @@ EOF
 |-------|------|
 | `cmd1 ; cmd2` | cmd1 の結果に関係なく cmd2 を実行 |
 | `cmd1 && cmd2` | cmd1 が **成功したら** cmd2 を実行 |
-| `cmd1 \|\| cmd2` | cmd1 が **失敗したら** cmd2 を実行 |
+| `cmd1 || cmd2` | cmd1 が **失敗したら** cmd2 を実行 |
 | `cmd &` | バックグラウンドで実行 |
 | `( cmd1; cmd2 )` | サブシェルで実行（中での `cd` や変数の変更は外に影響しない） |
 | `{ cmd1; cmd2; }` | 今のシェルでまとめて実行（`}` の前に `;` が必要） |
@@ -367,11 +369,11 @@ sed -i.bak 's/old/new/g' *.conf
 
 | 注意点 | NG | OK | 理由 |
 |-------|----|----|------|
-| ファイル名の空白 | `find . -name '*.txt' \| xargs rm` | `find . -name '*.txt' -print0 \| xargs -0 rm` | 空白や改行を含むファイル名が分割される |
+| ファイル名の空白 | `find . -name '*.txt' | xargs rm` | `find . -name '*.txt' -print0 | xargs -0 rm` | 空白や改行を含むファイル名が分割される |
 | `ls` の結果を処理する | `for f in $(ls *.txt)` | `for f in *.txt` | `ls` の出力は分割されやすく、処理用ではない |
 | 同じファイルに書き戻す | `sort file > file` | `sort file > tmp && mv tmp file`（`sort -o file file` も可） | `>` が先にファイルを空にしてしまい、中身が消える |
-| 無駄な `cat` | `cat file \| grep x` | `grep x file` | プロセスが 1 つ増えるだけ（動作は同じ） |
-| パイプの失敗を見逃す | `cmd1 \| cmd2`（`$?` は cmd2 の結果） | `set -o pipefail` か `${PIPESTATUS[@]}` を確認 | 途中のコマンドの失敗が分からない |
+| 無駄な `cat` | `cat file | grep x` | `grep x file` | プロセスが 1 つ増えるだけ（動作は同じ） |
+| パイプの失敗を見逃す | `cmd1 | cmd2`（`$?` は cmd2 の結果） | `set -o pipefail` か `${PIPESTATUS[@]}` を確認 | 途中のコマンドの失敗が分からない |
 | 削除・上書きを一発で実行する | `find ... -delete` をいきなり実行 | まず `-print` や `echo` で対象を確認してから実行 | 条件の間違いで大量のファイルを消してしまう |
 | `rm -rf` に変数を使う | `rm -rf "$dir/"*` | `rm -rf "${dir:?}/"*` | `$dir` が空だと `/` 以下を消そうとする。`:?` で空なら止める |
 | `grep` の正規表現 | `grep 1.2.3.4 log` | `grep -F 1.2.3.4 log` | `.` は「任意の 1 文字」なので `1x2y3z4` にも一致する |

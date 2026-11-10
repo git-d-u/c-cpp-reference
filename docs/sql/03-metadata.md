@@ -1,6 +1,6 @@
 # SQL 3. DB・テーブル・カラムの確認方法と information_schema
 
-[← 前: 権限と GRANT OPTION](02-grant.md) | [目次](../index.md)
+[← 前: 権限と GRANT OPTION](02-grant.md) | [目次](../index.md) | [次: ファイルの読み込みと出力 →](04-import-export.md)
 
 ---
 

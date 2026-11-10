@@ -94,6 +94,8 @@ nav:
       - 1. 基本構文: sql/01-syntax.md
       - 2. 権限と GRANT OPTION: sql/02-grant.md
       - 3. DB・テーブル・カラムの確認と information_schema: sql/03-metadata.md
+      - 4. ファイルの読み込みと出力: sql/04-import-export.md
+      - 5. ユーザーと権限の一覧を確認する: sql/05-users.md
   - HTML:
       - 1. 基本の構文: html/01-basics.md
       - 2. フォームとページの骨組み: html/02-forms-layout.md
@@ -119,6 +121,7 @@ nav:
       - 3. ログの場所と見方: linux/03-logs.md
       - 4. シェルスクリプトとワンライナー: linux/04-shell-script.md
       - 5. 標準入力・標準出力・標準エラー出力とリダイレクト: linux/05-stdio-redirect.md
+      - 6. ログを見やすく加工する: linux/06-log-processing.md
   - Windows:
       - 1. 標準的なディレクトリ構成: windows/01-directories.md
       - 2. セキュリティ上重要な場所: windows/02-security.md

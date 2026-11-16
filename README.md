@@ -1,6 +1,6 @@
 # C / C++ 基本リファレンス
 
-C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・HTML・PHP・JavaScript・Python・PowerShell・Linux・Windows の基本をまとめたリファレンスです。
+C言語とC++の基本的な文法・標準ライブラリに加え、アセンブラ（x86-64）・SQL・HTML・PHP・JavaScript・Python・PowerShell・Linux・Windows・フォレンジックの基本をまとめたリファレンスです。
 
 ## 📖 Webサイトで読む（おすすめ）
 
@@ -23,6 +23,7 @@ Markdown ファイルは [docs/](docs/) にあります。目次は [docs/index.
 - PowerShell: [docs/powershell/](docs/powershell/)
 - Linux: [docs/linux/](docs/linux/)
 - Windows: [docs/windows/](docs/windows/)
+- フォレンジック: [docs/forensics/](docs/forensics/)
 - 付録: [docs/appendix/](docs/appendix/)
 
 ## サイトの仕組み

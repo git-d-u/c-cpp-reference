@@ -1,5 +1,5 @@
 site_name: C / C++ 基本リファレンス
-site_description: C言語・C++・アセンブラ・SQL・HTML・PHP・JavaScript・Python・PowerShell・Linux・Windows の基本リファレンス
+site_description: C言語・C++・アセンブラ・SQL・HTML・PHP・JavaScript・Python・PowerShell・Linux・Windows・フォレンジックの基本リファレンス
 site_url: https://git-d-u.github.io/c-cpp-reference/
 repo_url: https://github.com/git-d-u/c-cpp-reference
 repo_name: git-d-u/c-cpp-reference
@@ -28,7 +28,7 @@ theme:
   icon:
     repo: fontawesome/brands/github
   features:
-    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / HTML / PHP / JavaScript / Python / PowerShell / Linux / Windows / 付録 のタブ
+    - navigation.tabs          # 上部に C / C++ / アセンブラ / SQL / HTML / PHP / JavaScript / Python / PowerShell / Linux / Windows / フォレンジック / 付録 のタブ
     - navigation.sections
     - navigation.footer        # ページ下部に前後ページへのリンク
     - navigation.top           # 「トップへ戻る」ボタン
@@ -126,6 +126,9 @@ nav:
       - 1. 標準的なディレクトリ構成: windows/01-directories.md
       - 2. セキュリティ上重要な場所: windows/02-security.md
       - 3. ログの場所と見方: windows/03-logs.md
+  - フォレンジック:
+      - 1. 証拠の集め方の基本: forensics/01-basics.md
+      - 2. OWASP に基づくログと調査: forensics/02-owasp-logging.md
   - 付録:
       - C と C++ の違い: appendix/c-vs-cpp.md
       - ビルドの基本: appendix/build.md

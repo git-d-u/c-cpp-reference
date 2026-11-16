@@ -353,6 +353,24 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
 </div>
 
+## フォレンジック
+
+<div class="grid cards" markdown>
+
+-   **[1. 証拠の集め方の基本](forensics/01-basics.md)**
+
+    ---
+
+    RFC 3227 に基づく収集の原則、揮発性の順序、やってはいけないこと、証拠保全の連鎖、ハッシュ値と時刻の記録
+
+-   **[2. OWASP に基づくログと調査](forensics/02-owasp-logging.md)**
+
+    ---
+
+    記録すべきイベントと項目、記録してはいけないデータ、ログの保護、Logging Vocabulary、A09:2025、調査での読み方
+
+</div>
+
 ## 付録
 
 <div class="grid cards" markdown>

@@ -57,6 +57,12 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
     #include / #define / 条件コンパイル / マクロ
 
+-   **[9. OS コマンドの呼び出しと疑似コマンドの作成](c/09-os-commands.md)**
+
+    ---
+
+    system / popen / fork・exec / CreateProcess、Linux と Windows の対応、コマンドインジェクション対策、mycat・myls・mydir・小さなシェル
+
 </div>
 
 ## C++

@@ -377,6 +377,18 @@ C言語とC++の基本的な文法・標準ライブラリに加え、アセン�
 
 </div>
 
+## 情報処理安全確保支援士
+
+<div class="grid cards" markdown>
+
+-   **[科目B対策（得意分野診断）](sc/index.md)**
+
+    ---
+
+    IPA の過去問をもとにした8分野の一問一答。ブラウザの中で自動採点し、分野別の正答率を表示
+
+</div>
+
 ## 付録
 
 <div class="grid cards" markdown>

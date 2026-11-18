@@ -24,6 +24,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      # 得意分野診断の問題データを検査する（エラーがあれば公開しない）
+      - run: node tools/validate_shindan.js docs/sc/shindan/questions.json
       - run: mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
         with:

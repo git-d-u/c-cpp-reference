@@ -130,6 +130,8 @@ nav:
   - フォレンジック:
       - 1. 証拠の集め方の基本: forensics/01-basics.md
       - 2. OWASP に基づくログと調査: forensics/02-owasp-logging.md
+  - 支援士:
+      - 科目B対策: sc/index.md
   - 付録:
       - C と C++ の違い: appendix/c-vs-cpp.md
       - ビルドの基本: appendix/build.md

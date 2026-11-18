@@ -24,6 +24,7 @@ Markdown ファイルは [docs/](docs/) にあります。目次は [docs/index.
 - Linux: [docs/linux/](docs/linux/)
 - Windows: [docs/windows/](docs/windows/)
 - フォレンジック: [docs/forensics/](docs/forensics/)
+- 情報処理安全確保支援士 科目B対策: [docs/sc/](docs/sc/)
 - 付録: [docs/appendix/](docs/appendix/)
 
 ## サイトの仕組み
